@@ -33,7 +33,7 @@ def initialiser_assistant():
         chunks.append(passage)
         i += 1
 
-  def charger_modele():
+def charger_modele():    
     model = SentenceTransformer("paraphrase-multilingual-MiniLM-L12-v2")
     embeddings = np.asarray(model.encode(chunks), dtype="float32")
     faiss.normalize_L2(embeddings)

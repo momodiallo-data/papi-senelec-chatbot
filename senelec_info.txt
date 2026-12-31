@@ -1,0 +1,598 @@
+DOCUMENT : PRESENTATION DE SENELEC
+
+Senelec signifie Société Nationale d'Électricité du Sénégal.
+C'est une entreprise à capitaux publics majoritaires qui joue un rôle important dans le secteur énergétique sénégalais.
+
+Ses principales activités sont :
+- La production d'électricité.
+- Le transport de l'électricité.
+- La distribution de l'électricité.
+- La commercialisation de l'électricité.
+
+Senelec contribue au développement économique et social du Sénégal en assurant la disponibilité et l'acheminement de l'énergie électrique.
+
+DOCUMENT : CONTACT DE SENELEC
+
+Le site officiel de Senelec indique les coordonnées suivantes :
+Téléphone : +221 33 867 66 66
+Adresse : 28 Rue Vincens, Dakar, Sénégal
+Email : contact@senelec.sn
+
+DOCUMENT : WOYOFAL
+
+Woyofal est le service de compteur électrique prépayé de Senelec.
+
+Les clients peuvent acheter du crédit auprès :
+- Des agences Senelec.
+- Des boutiques Woyofal agréées.
+- Des partenaires de paiement électronique.
+
+Lors d'un achat de crédit Woyofal, un code de recharge de 20 chiffres, appelé token, est remis au client.
+
+DOCUMENT : PROBLEMES D'ELECTRICITE
+
+En cas de panne d'électricité, il est conseillé de vérifier si les voisins sont également privés d'électricité.
+
+Si les voisins ont de l'électricité, le client peut vérifier son disjoncteur.
+
+Si la panne persiste, le client doit contacter Senelec.
+
+En cas de dysfonctionnement du compteur, aucune intervention personnelle sur le compteur n'est autorisée. Le client doit contacter Senelec.
+
+DOCUMENT : SERVICES CLIENTS
+
+Le site officiel de Senelec présente notamment les services suivants :
+- Demande de branchement.
+- Suivi d'une demande.
+- Réclamations.
+- Informations tarifaires.
+- Services liés aux compteurs et aux factures via l'espace client.
+
+Les informations détaillées sur les démarches doivent être vérifiées sur les canaux officiels de Senelec.
+
+
+DOCUMENT : PROCEDURE DETAILLEE DE RECHARGE WOYOFAL
+
+Le crédit Woyofal est acheté auprès des agences Senelec, des boutiques agréées et des partenaires de paiement électronique.
+
+Après l'achat, le client reçoit un token de 20 chiffres.
+
+Pour recharger le compteur :
+1. Brancher le clavier sur une prise proche du compteur.
+2. Attendre les messages CONNECT puis SUCCES.
+3. Saisir le code 804 et valider pour vérifier le numéro du compteur.
+4. Comparer les 11 chiffres affichés avec le numéro de série indiqué sur le ticket.
+5. Saisir le token de 20 chiffres et valider.
+6. Le compteur affiche la quantité d'énergie reçue en kWh.
+
+Les messages SUCCES ou ACCEPTE indiquent que la recharge a réussi.
+Les messages ECHEC ou FAILED indiquent que la recharge a échoué.
+Si le problème persiste, le client doit contacter Senelec.
+
+DOCUMENT : CONSULTATION DU SOLDE WOYOFAL
+
+Pour consulter le solde disponible :
+1. Vérifier que le clavier est connecté au compteur.
+2. Saisir le code 801.
+3. Le solde disponible s'affiche sur l'écran du compteur.
+
+DOCUMENT : ALERTE DE CREDIT FAIBLE
+
+Le compteur Woyofal émet un bip sonore lorsque le crédit disponible est inférieur ou égal à 5 kWh.
+Cette alerte indique au client qu'il doit prévoir une recharge.
+
+DOCUMENT : EPUISEMENT RAPIDE DU CREDIT
+
+L'épuisement rapide du crédit peut être lié :
+- À l'utilisation d'appareils électriques énergivores.
+- À une installation électrique intérieure non conforme.
+- À des habitudes de consommation peu économes.
+
+DOCUMENT : RECLAMATIONS SENELEC
+
+Un client insatisfait peut effectuer une réclamation :
+- Dans son agence Senelec d'appartenance.
+- Par courrier.
+- En contactant le service client.
+- Sur les réseaux sociaux officiels de Senelec.
+
+DOCUMENT : DEMENAGEMENT ET RESILIATION
+
+Lors d'un déménagement, le client doit résilier son ancien contrat et demander un nouvel abonnement pour sa nouvelle résidence.
+
+Pour la résiliation, il doit présenter sa pièce d'identité et son contrat d'abonnement.
+
+Le client peut demander à laisser le compteur sur place pour le prochain occupant ou demander sa dépose par Senelec.
+
+Le client ne doit jamais déplacer lui-même le compteur ou le clavier. Cette opération est réservée à Senelec.
+
+DOCUMENT : COUPURES ET URGENCES
+
+En cas de coupure soudaine :
+- Vérifier le disjoncteur.
+- Vérifier si les voisins disposent toujours d'électricité.
+- Si la coupure persiste, contacter Senelec.
+
+En cas de coupure malgré un crédit Woyofal disponible :
+- Vérifier le disjoncteur et l'installation intérieure.
+- Si le problème persiste, signaler l'incident à Senelec.
+
+En cas de dysfonctionnement du compteur, aucune intervention personnelle n'est autorisée. Le client doit contacter immédiatement Senelec.
+
+DOCUMENT : ESPACE CLIENT SENELEC
+
+L'espace client permet notamment :
+- De suivre les achats des compteurs Woyofal.
+- De consulter les factures des compteurs classiques.
+- De retrouver les codes de recharge.
+- De suivre les réclamations.
+- De suivre une demande d'abonnement.
+
+La création de compte utilise un numéro de téléphone vérifié par SMS.
+Le client choisit ensuite un code PIN personnel qu'il ne doit communiquer à personne.
+
+DOCUMENT : SOURCES ET VERIFICATION
+
+Les informations relatives aux procédures, aux tarifs et aux contacts doivent être vérifiées sur les canaux officiels de Senelec.
+
+Les tarifs et frais peuvent évoluer.
+En cas d'informations contradictoires entre les pages officielles, le chatbot doit éviter de donner une valeur incertaine et orienter le client vers Senelec.
+
+
+DOCUMENT : DEMANDE DE BRANCHEMENT BASSE TENSION
+
+Toute personne souhaitant bénéficier d'un abonnement électrique doit se rendre dans une agence Senelec pour remplir un formulaire de demande d'abonnement.
+
+Les documents à fournir comprennent :
+
+- Une copie de la pièce d'identité du demandeur.
+- Un titre d'occupation légal du local : titre de propriété, bail ou contrat de location légalisé.
+- Une attestation de conformité COSSUEL lorsque l'installation électrique est neuve ou rénovée.
+- Une autorisation d'occupation pour les places publiques.
+
+Pour les personnes morales telles que les sociétés, commerces et associations, un extrait du registre de commerce ou une autorisation légale d'exercer est demandé.
+
+Le dossier est examiné par Senelec avant la réalisation du branchement et la mise en service.
+
+DOCUMENT : SUIVI D'UNE DEMANDE DE BRANCHEMENT
+
+Le client ayant déposé une demande d'abonnement peut suivre son dossier en ligne depuis le site officiel de Senelec.
+
+Pour effectuer le suivi, il doit renseigner :
+
+- Le numéro d'avis figurant sur le reçu remis lors du dépôt de la demande.
+- Le numéro de téléphone déclaré lors du dépôt du dossier.
+
+Le suivi permet de connaître les différentes étapes du traitement de la demande, depuis le dépôt du dossier jusqu'à la mise en service du compteur.
+
+DOCUMENT : ATTESTATION COSSUEL
+
+Le COSSUEL intervient dans le contrôle de conformité des installations électriques intérieures.
+
+L'attestation de conformité COSSUEL est exigée par Senelec lorsque l'installation électrique est neuve ou a fait l'objet d'une rénovation.
+
+Le client doit fournir cette attestation dans son dossier de demande de branchement lorsque cette exigence s'applique.
+
+DOCUMENT : INFORMATIONS SUR LES FRAIS DE BRANCHEMENT
+
+Les frais de branchement dépendent notamment du type de raccordement, de la puissance demandée et des travaux nécessaires.
+
+Le montant exact doit être confirmé auprès de Senelec après étude du dossier.
+
+Le chatbot ne doit pas communiquer un montant unique sans connaître la situation du client et les conditions techniques du raccordement.
+
+DOCUMENT : DEMANDE DE BRANCHEMENT ELECTRIQUE - GENERALITES
+
+Une demande de branchement électrique est une démarche effectuée auprès de Senelec pour obtenir un raccordement au réseau électrique et souscrire un abonnement.
+
+Toute personne souhaitant bénéficier de l'électricité dans un logement, un commerce ou un autre local doit effectuer une demande d'abonnement auprès de Senelec.
+
+Pour un raccordement classique en basse tension, le demandeur doit se rendre dans une agence Senelec afin de remplir le formulaire de demande d'abonnement.
+
+Le raccordement en basse tension concerne notamment les logements, les petits commerces et les installations ordinaires alimentées par le réseau basse tension.
+
+DOCUMENT : PIECES A FOURNIR POUR UN BRANCHEMENT BASSE TENSION
+
+Pour effectuer une demande d'abonnement en basse tension, le client doit fournir les documents suivants :
+
+1. Une demande d'abonnement à remplir auprès de l'agence Senelec.
+2. Une copie du document justifiant l'occupation légale du local.
+3. Une pièce d'identité du demandeur.
+4. Une attestation de conformité COSSUEL lorsque l'installation électrique est neuve ou rénovée.
+
+Les justificatifs d'occupation acceptés peuvent notamment être :
+- Un titre de propriété.
+- Un bail.
+- Un contrat de location légalisé.
+- Une autorisation d'occuper pour les places publiques.
+
+Les pièces d'identité demandées dépendent de la situation du demandeur.
+
+Pour un client de nationalité sénégalaise :
+- Une copie de la carte nationale d'identité.
+
+Pour un client étranger :
+- Une carte d'identité d'étranger.
+- Un récépissé peut être accepté provisoirement pour l'abonnement.
+
+Pour un ressortissant étranger de la zone CEDEAO :
+- Une carte d'identité CEDEAO.
+
+Pour les personnes morales, notamment les sociétés, commerces et associations :
+- Une copie de l'extrait du registre de commerce.
+- Ou une autorisation légale d'exercer.
+
+Le demandeur doit vérifier auprès de son agence si des documents complémentaires sont nécessaires selon la nature de son installation.
+
+DOCUMENT : DEMANDE DE BRANCHEMENT POUR UN LOCATAIRE
+
+Une personne qui loue un logement peut effectuer une demande d'abonnement auprès de Senelec.
+
+Elle doit notamment fournir un justificatif légal d'occupation du local.
+
+Les documents pouvant servir de justificatif comprennent :
+- Un bail.
+- Un contrat de location légalisé.
+
+Le locataire doit également présenter sa pièce d'identité et les autres documents exigés pour le type d'installation concerné.
+
+La demande doit être effectuée auprès d'une agence Senelec.
+
+DOCUMENT : DEMANDE DE BRANCHEMENT POUR UN PROPRIETAIRE
+
+Un propriétaire souhaitant faire raccorder son logement au réseau électrique doit effectuer une demande d'abonnement auprès de Senelec.
+
+Il doit notamment fournir :
+- Une pièce d'identité.
+- Un justificatif légal d'occupation du local, par exemple un titre de propriété.
+- Une attestation de conformité COSSUEL si l'installation électrique est neuve ou rénovée.
+- Le formulaire de demande d'abonnement rempli auprès de l'agence.
+
+DOCUMENT : DEMANDE DE BRANCHEMENT POUR UNE ENTREPRISE OU UN COMMERCE
+
+Les entreprises, commerces, associations et autres personnes morales peuvent également demander un raccordement électrique auprès de Senelec.
+
+Pour une demande classique en basse tension, les documents peuvent notamment comprendre :
+- Le formulaire de demande d'abonnement.
+- Une copie de l'extrait du registre de commerce ou une autorisation légale d'exercer.
+- Un justificatif légal d'occupation du local.
+- Les documents d'identification nécessaires.
+- Une attestation COSSUEL lorsque l'installation est neuve ou rénovée.
+
+Les besoins importants en puissance électrique ou les travaux spécifiques sur le réseau peuvent nécessiter une procédure particulière.
+
+DOCUMENT : ROLE DE L'ATTESTATION COSSUEL
+
+Le COSSUEL est l'organisme chargé du contrôle de conformité des installations électriques intérieures.
+
+L'attestation de conformité COSSUEL permet de confirmer que l'installation électrique respecte les exigences de sécurité applicables.
+
+Cette attestation est notamment demandée par Senelec lorsque l'installation électrique est neuve ou rénovée.
+
+Elle concerne particulièrement :
+- Les nouvelles constructions.
+- Les bâtiments ayant fait l'objet d'une rénovation électrique.
+- Les installations électriques intérieures nécessitant une vérification de conformité.
+
+Le client ne doit pas effectuer lui-même des manipulations dangereuses sur son installation pour obtenir cette conformité.
+
+Pour connaître les démarches de contrôle et d'obtention de l'attestation, il doit se renseigner auprès du COSSUEL ou d'un professionnel habilité.
+
+DOCUMENT : ETAPES D'UNE DEMANDE DE BRANCHEMENT
+
+Une demande classique de branchement en basse tension suit généralement les étapes suivantes :
+
+ETAPE 1 : PREPARATION DU DOSSIER
+
+Le demandeur rassemble les documents nécessaires :
+- Pièce d'identité.
+- Justificatif légal d'occupation du local.
+- Attestation COSSUEL si elle est exigée.
+- Documents complémentaires selon sa situation.
+
+ETAPE 2 : DEPOT DE LA DEMANDE
+
+Le demandeur se rend dans son agence Senelec et remplit le formulaire de demande d'abonnement.
+
+Il remet les documents nécessaires à l'agent chargé du traitement de la demande.
+
+ETAPE 3 : OBTENTION DU RECU
+
+Après le dépôt de la demande, un reçu est remis au demandeur.
+
+Ce reçu contient notamment un numéro d'avis de demande d'abonnement.
+
+Ce numéro est important car il permet de suivre l'évolution du dossier.
+
+Le demandeur doit conserver soigneusement ce reçu.
+
+ETAPE 4 : TRAITEMENT DE LA DEMANDE
+
+Senelec traite le dossier et fait avancer les différentes étapes nécessaires au raccordement.
+
+Le traitement peut comprendre des vérifications administratives et techniques.
+
+ETAPE 5 : REALISATION DU BRANCHEMENT
+
+Lorsque les conditions nécessaires sont réunies, les opérations de raccordement sont organisées.
+
+Les modalités dépendent notamment de la situation du local et des caractéristiques du réseau électrique.
+
+ETAPE 6 : MISE EN SERVICE DU COMPTEUR
+
+La dernière étape consiste à mettre le compteur en service afin que le client puisse bénéficier de l'électricité.
+
+Le suivi de la demande permet de connaître l'évolution du dossier jusqu'à cette mise en service.
+
+DOCUMENT : SUIVI D'UNE DEMANDE DE BRANCHEMENT
+
+Après avoir déposé une demande d'abonnement en agence, le client peut suivre son dossier en ligne.
+
+Senelec met à disposition un service de suivi des demandes d'abonnement.
+
+Pour consulter l'état de sa demande, le client doit renseigner :
+- Le numéro d'avis de sa demande.
+- Le numéro de téléphone qu'il avait déclaré lors du dépôt du dossier.
+
+Le numéro d'avis figure sur le reçu remis par l'agence Senelec.
+
+Le service permet de suivre les différentes étapes, depuis le dépôt du dossier jusqu'à la mise en service du compteur.
+
+Lien officiel :
+https://espaceclient.senelec.sn/suivi-abonnement
+
+Si le client a perdu son reçu ou ne retrouve plus son numéro d'avis, il doit contacter son agence Senelec pour obtenir de l'assistance.
+
+DOCUMENT : DELAIS DE TRAITEMENT D'UNE DEMANDE DE BRANCHEMENT
+
+Le délai de traitement d'une demande de branchement dépend de plusieurs éléments :
+- La nature de la demande.
+- La complétude du dossier administratif.
+- La conformité de l'installation électrique.
+- La situation technique du réseau.
+- La nécessité éventuelle de réaliser des travaux supplémentaires.
+
+Le délai exact d'un branchement domestique classique en basse tension n'est pas précisé dans les informations officielles consultées.
+
+Le client doit donc consulter son agence ou utiliser le service de suivi de demande pour connaître l'avancement de son dossier.
+
+Il ne faut pas considérer qu'un délai identique s'applique à toutes les demandes.
+
+DOCUMENT : FRAIS DE BRANCHEMENT ET D'ABONNEMENT
+
+Les frais liés à une demande d'abonnement ou de raccordement peuvent varier selon le type de compteur, la nature de l'installation et les travaux éventuellement nécessaires.
+
+Les informations tarifaires publiées par Senelec mentionnent notamment les frais d'abonnement suivants :
+
+Pour les compteurs Woyofal :
+- Compteur monophasé : 4 689 FCFA.
+- Compteur triphasé : 5 950 FCFA.
+
+Pour les compteurs postpayés :
+- Les frais d'abonnement commencent à partir de 18 460 FCFA, selon l'usage du client.
+
+Ces montants sont des frais d'abonnement mentionnés dans la FAQ officielle Woyofal. Ils ne doivent pas être automatiquement assimilés au coût total de tous les travaux de raccordement.
+
+Le coût réel d'une demande peut nécessiter une évaluation par Senelec.
+
+Le client doit demander un devis ou une confirmation auprès de son agence avant de procéder au paiement.
+
+Aucun montant unique ne doit être annoncé comme tarif universel pour tous les branchements domestiques.
+
+DOCUMENT : QUE FAIRE SI UNE DEMANDE DE BRANCHEMENT TARDE ?
+
+Lorsqu'une demande de branchement tarde à être traitée, le client peut :
+
+1. Vérifier l'état de sa demande sur le service officiel de suivi.
+2. Utiliser son numéro d'avis et le numéro de téléphone déclaré lors du dépôt.
+3. Contacter ou se rendre dans son agence Senelec.
+4. Demander si le dossier est complet.
+5. Se renseigner sur les éventuelles difficultés techniques ou administratives qui retardent le raccordement.
+
+Le client doit conserver son reçu et les justificatifs relatifs à sa demande.
+
+DOCUMENT : QUE FAIRE EN CAS DE DOSSIER INCOMPLET ?
+
+Si le dossier de demande d'abonnement est incomplet, le demandeur doit se rapprocher de son agence Senelec pour connaître les pièces manquantes.
+
+Il doit ensuite compléter son dossier avec les documents demandés.
+
+Les pièces manquantes peuvent notamment concerner :
+- La pièce d'identité.
+- Le justificatif d'occupation du local.
+- L'attestation COSSUEL.
+- Les documents administratifs d'une entreprise ou d'une association.
+
+Le demandeur doit éviter de supposer qu'un document est facultatif sans confirmation de Senelec.
+
+DOCUMENT : BRANCHEMENT DANS UNE NOUVELLE CONSTRUCTION
+
+Lorsqu'une personne construit un nouveau logement, elle doit prévoir la conformité de son installation électrique intérieure avant de demander son abonnement.
+
+Pour une installation neuve, Senelec demande notamment une attestation de conformité COSSUEL.
+
+Le demandeur doit également présenter :
+- Une pièce d'identité.
+- Un justificatif légal d'occupation du local.
+- Le formulaire de demande d'abonnement.
+- Les autres documents exigés par l'agence.
+
+Il est conseillé d'anticiper les démarches de conformité électrique afin de faciliter le traitement de la demande de branchement.
+
+DOCUMENT : BRANCHEMENT POUR UNE INSTALLATION RENOVEE
+
+Lorsqu'un bâtiment fait l'objet d'une rénovation de son installation électrique, une attestation de conformité COSSUEL peut être exigée pour la demande d'abonnement.
+
+Le client doit se renseigner auprès de Senelec sur les documents nécessaires avant de déposer son dossier.
+
+Toute intervention sur l'installation électrique doit respecter les règles de sécurité.
+
+DOCUMENT : DIFFERENCE ENTRE BASSE TENSION, MOYENNE TENSION ET HAUTE TENSION
+
+Les demandes de raccordement ne suivent pas toutes la même procédure.
+
+La basse tension (BT) concerne principalement les logements, les petits commerces et les installations ordinaires.
+
+La moyenne tension (HTA) concerne notamment certaines entreprises, installations professionnelles et projets nécessitant une alimentation électrique plus importante.
+
+La haute tension (HTB) concerne des installations et projets de grande envergure.
+
+Les demandes classiques de branchement domestique en basse tension sont généralement déposées auprès d'une agence Senelec.
+
+Les projets nécessitant la construction d'ouvrages électriques ou des travaux particuliers peuvent relever de la procédure du Guichet Unique de Senelec.
+
+DOCUMENT : GUICHET UNIQUE DE SENELEC - CLIENTS SPECIAUX
+
+Le Guichet Unique est un dispositif de Senelec destiné notamment aux investisseurs et aux clients ayant des projets de raccordement nécessitant la construction d'ouvrages électriques en basse tension, moyenne tension ou haute tension.
+
+Il permet de centraliser les échanges entre les clients et les différents services techniques concernés.
+
+Cette procédure concerne les projets spéciaux et ne doit pas être confondue avec une demande classique de branchement domestique.
+
+Le dossier technique peut notamment comprendre :
+- Cinq exemplaires du dossier technique.
+- Un plan de situation du projet.
+- Un plan d'alimentation électrique.
+- Des notes de calcul électriques et mécaniques.
+- Des plans de génie civil du poste.
+- Des plans des équipements électriques.
+- Des plans de protection et de contrôle-commande.
+- Les fiches techniques du matériel proposé.
+
+Le comité d'approbation se réunit chaque mercredi.
+
+Senelec indique que les réponses aux dossiers déposés pendant une semaine sont disponibles le jeudi de la semaine suivante.
+
+La procédure comprend plusieurs étapes :
+1. Dépôt du dossier technique pour approbation.
+2. Suivi et contrôle des travaux.
+3. Réception des ouvrages.
+4. Raccordement et mise en service.
+
+Pour le suivi des travaux, le client peut devoir fournir :
+- Une demande de démarrage des travaux accompagnée d'un planning.
+- Les documents demandés dans la lettre d'approbation.
+- Les numéros de série des équipements concernés.
+
+Pour la réception des travaux, il peut être demandé :
+- Une lettre de demande de réception.
+- Les procès-verbaux d'essai des équipements.
+- Les plans de récolement géoréférencés en format papier et numérique.
+
+Pour le raccordement et la mise en service, il faut notamment :
+- Une lettre de demande de raccordement.
+- La quittance de paiement de l'avance sur consommation.
+
+Les prestations d'étude, de suivi, de contrôle et certains essais sont payants.
+
+Les tarifs publiés par Senelec pour cette procédure spéciale comprennent notamment :
+- Étude, approbation, suivi et contrôle HT : 588 000 FCFA.
+- Étude, approbation, suivi et contrôle MT : 179 000 FCFA.
+- Raccordement UP2 avec travaux réseau : 109 000 FCFA.
+- Raccordement UP2 sans travaux réseau : 29 000 FCFA.
+
+Ces montants concernent les prestations du Guichet Unique et ne constituent pas les tarifs habituels d'un branchement domestique.
+
+DOCUMENT : CONTACT DU GUICHET UNIQUE
+
+Pour les projets de raccordement spéciaux, les clients peuvent contacter le Guichet Unique de Senelec.
+
+Téléphone : +221 33 865 01 12
+Email : guichetunique@senelec.sn
+
+Adresse :
+Département Grands Comptes,
+Sacré-Cœur Pyrotechnique,
+vers la Boulangerie Jaune,
+Ancienne Piste, Dakar.
+
+Horaires indiqués :
+Du lundi au vendredi, de 8 h à 15 h 30.
+
+Il est conseillé de confirmer les horaires avant de se déplacer.
+
+DOCUMENT : QUESTIONS FREQUENTES SUR LES DEMANDES DE BRANCHEMENT
+
+Question : Où dois-je déposer une demande de branchement électrique ?
+
+Réponse : Pour un branchement classique en basse tension, rendez-vous dans une agence Senelec et remplissez le formulaire de demande d'abonnement.
+
+Question : Quels documents faut-il pour avoir un compteur Senelec ?
+
+Réponse : Il faut notamment une pièce d'identité, un justificatif légal d'occupation du local et, lorsque l'installation est neuve ou rénovée, une attestation de conformité COSSUEL.
+
+Question : Est-ce qu'un locataire peut demander un compteur Senelec ?
+
+Réponse : Oui. Il doit notamment présenter un justificatif légal d'occupation du local, comme un bail ou un contrat de location légalisé, ainsi que les autres pièces demandées.
+
+Question : Est-ce qu'un propriétaire doit présenter son titre de propriété ?
+
+Réponse : Le titre de propriété constitue l'un des justificatifs légaux d'occupation acceptés par Senelec. D'autres justificatifs sont également prévus selon la situation.
+
+Question : Le COSSUEL est-il obligatoire pour tout le monde ?
+
+Réponse : L'attestation de conformité COSSUEL est notamment demandée lorsque l'installation électrique est neuve ou rénovée. Il faut vérifier les exigences applicables auprès de Senelec.
+
+Question : Comment savoir si mon branchement est prêt ?
+
+Réponse : Utilisez le service officiel de suivi de demande avec le numéro d'avis figurant sur votre reçu et le numéro de téléphone déclaré lors du dépôt.
+
+Question : J'ai perdu mon numéro d'avis. Que dois-je faire ?
+
+Réponse : Contactez l'agence Senelec où vous avez déposé votre demande afin d'obtenir de l'aide pour retrouver les informations de votre dossier.
+
+Question : Combien coûte un nouveau compteur Senelec ?
+
+Réponse : Les frais dépendent notamment du type d'abonnement et du compteur. La FAQ officielle indique des frais d'abonnement de 4 689 FCFA pour un Woyofal monophasé et de 5 950 FCFA pour un Woyofal triphasé. Pour un abonnement postpayé, les frais commencent à 18 460 FCFA selon l'usage. Le coût total éventuel des travaux doit être confirmé auprès de Senelec.
+
+Question : Combien de temps faut-il pour obtenir un branchement ?
+
+Réponse : Le délai dépend du dossier et des conditions techniques. Le délai exact d'un branchement domestique classique n'est pas précisé dans les informations officielles consultées. Le client peut suivre son dossier en ligne ou contacter son agence.
+
+Question : Puis-je faire ma demande de branchement entièrement en ligne ?
+
+Réponse : Les informations officielles indiquent que la demande classique en basse tension se fait en se rendant dans une agence pour remplir le formulaire. Un service en ligne permet ensuite de suivre la demande.
+
+Question : Que faire si mon dossier est bloqué ?
+
+Réponse : Vérifiez son état grâce au numéro d'avis et au numéro de téléphone déclaré. Si nécessaire, contactez l'agence pour connaître les éventuelles pièces manquantes ou difficultés rencontrées.
+
+Question : Une entreprise peut-elle demander un branchement ?
+
+Réponse : Oui. Une entreprise ou un commerce peut demander un abonnement. Elle doit notamment fournir un extrait du registre de commerce ou une autorisation légale d'exercer, ainsi que les autres documents nécessaires.
+
+Question : Le Guichet Unique concerne-t-il les particuliers ?
+
+Réponse : Le Guichet Unique concerne principalement les clients spéciaux et les projets nécessitant des travaux particuliers sur le réseau électrique. Une demande domestique classique doit normalement être déposée auprès d'une agence Senelec.
+
+Question : Où trouver le suivi de ma demande ?
+
+Réponse : Rendez-vous sur :
+https://espaceclient.senelec.sn/suivi-abonnement
+
+DOCUMENT : CONSIGNES DE REPONSE DU CHATBOT SUR LES BRANCHEMENTS
+
+Lorsqu'un client pose une question sur une demande de branchement, le chatbot doit d'abord identifier la situation :
+- S'agit-il d'un logement ordinaire ?
+- S'agit-il d'un commerce ou d'une entreprise ?
+- S'agit-il d'un projet nécessitant des travaux électriques importants ?
+- Le client souhaite-t-il déposer une demande, connaître les pièces à fournir, vérifier les frais ou suivre un dossier déjà déposé ?
+
+Pour une demande domestique classique, le chatbot doit orienter le client vers une agence Senelec.
+
+Pour le suivi d'une demande déjà déposée, il doit expliquer comment utiliser le numéro d'avis et le numéro de téléphone déclaré.
+
+Pour les questions concernant les frais, il doit distinguer les frais d'abonnement des coûts éventuels des travaux de raccordement.
+
+Pour les projets spéciaux, il peut orienter le client vers le Guichet Unique.
+
+Le chatbot ne doit jamais inventer :
+- Un tarif non confirmé.
+- Un délai de branchement non publié.
+- Une pièce obligatoire qui n'est pas mentionnée dans les informations disponibles.
+- Une garantie de raccordement à une date précise.
+
+Lorsque les informations ne suffisent pas, le chatbot doit conseiller au client de contacter directement Senelec ou de se rendre dans son agence.
+
+
+```

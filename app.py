@@ -39,10 +39,16 @@ def initialiser_assistant():
     index = faiss.IndexFlatIP(embeddings.shape[1])
     index.add(embeddings)
 
-    api_key = os.environ.get("GROQ_API_KEY")
-    if not api_key:
-        raise RuntimeError("La clé GROQ_API_KEY n'est pas configurée dans l'environnement.")
-    llm = ChatGroq(model="openai/gpt-oss-20b", temperature=0)
+    api_key = st.secrets.get("GROQ_API_KEY") or os.environ.get("GROQ_API_KEY")
+
+if not api_key:
+    raise RuntimeError("La clé GROQ_API_KEY n'est pas configurée.")
+
+llm = ChatGroq(
+    model="openai/gpt-oss-20b",
+    temperature=0,
+    api_key=api_key
+)
     return model, index, chunks, llm
 
 

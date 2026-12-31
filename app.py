@@ -33,6 +33,7 @@ def initialiser_assistant():
         chunks.append(passage)
         i += 1
 
+  def charger_modele():
     model = SentenceTransformer("paraphrase-multilingual-MiniLM-L12-v2")
     embeddings = np.asarray(model.encode(chunks), dtype="float32")
     faiss.normalize_L2(embeddings)
@@ -41,15 +42,19 @@ def initialiser_assistant():
 
     api_key = st.secrets.get("GROQ_API_KEY") or os.environ.get("GROQ_API_KEY")
 
-if not api_key:
-    raise RuntimeError("La clé GROQ_API_KEY n'est pas configurée.")
+    if not api_key:
+        raise RuntimeError("La clé GROQ_API_KEY n'est pas configurée.")
 
-llm = ChatGroq(
-    model="openai/gpt-oss-20b",
-    temperature=0,
-    api_key=api_key
-)
+    llm = ChatGroq(
+        model="openai/gpt-oss-20b",
+        temperature=0,
+        api_key=api_key
+    )
+
     return model, index, chunks, llm
+
+
+def recherche_hybride(question, model, index, chunks, k=5):
 
 
 def recherche_hybride(question, model, index, chunks, k=5):
